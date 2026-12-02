@@ -3,7 +3,7 @@ class chartbook:
         self.user_name = ""
         self.password = ""
         self.loggin = False
-        self.menu()
+        # self.menu() this direct call main menu this rough.py
 
     def menu(self):
         user_input = input("""
@@ -12,7 +12,9 @@ welcome to my Chatbook  !! How  would you like to proceed
 2.press 2 to signig 
 3.press 3 to write post 
 4.press 4 to message a friend 
-5.press any other key exit """)
+5.press any other key exit     
+
+--> """)
 
         # This like normal project i am Done ML AND DL AND RAG AND langchain and multiegents but still wrok on my oops
 
@@ -23,10 +25,11 @@ welcome to my Chatbook  !! How  would you like to proceed
             self.signig()
 
         elif user_input == "3":
+            self.my_post()
             pass
 
         elif user_input == "4":
-            pass
+            self.send_messges()
 
         else:
             exit()
@@ -60,5 +63,24 @@ welcome to my Chatbook  !! How  would you like to proceed
         print("\n")
         self.menu()
 
+    def my_post(self):
+        if self.loggin == True:
+            txt = input("Enter your message hare --> ")
+            print(f"Following content has been posted {txt}")
+        else:
+            print("You Need to loggin first to post sumthing ")
+            self.menu()
 
-obj = chartbook()
+    def send_messges(self):
+        if self.loggin == True:
+            txt = input("Enter your message hare --> ")
+            friend = input("Whom to Send the mesg -> ")
+            print("your message has been frnd ")
+        else:
+            print("You Need to loggin first to post sumthing ")
+        print("\n")
+        self.menu()
+
+
+# user1 = chartbook()
+5
