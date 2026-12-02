@@ -17,9 +17,10 @@ welcome to my Chatbook  !! How  would you like to proceed
         # This like normal project i am Done ML AND DL AND RAG AND langchain and multiegents but still wrok on my oops
 
         if user_input == "1":
-            pass
+            self.signup()
+
         elif user_input == "2":
-            pass
+            self.signig()
 
         elif user_input == "3":
             pass
@@ -29,6 +30,35 @@ welcome to my Chatbook  !! How  would you like to proceed
 
         else:
             exit()
+
+    def signup(self):
+        email = input("Enter Your Email hare -> ")
+        pwd = input("Setup your password hare -> ")
+        self.user_name = email
+        self.password = pwd
+        print("\n")
+        # this first loggic to used to user come first time come your page and try agial New Account setup
+
+        print("You Have signed up Successfully")
+        print("\n")
+        self.menu()
+
+    def signig(self):
+        if self.user_name == "" and self.password == "":
+            print("Please signup first by pressing 1 in the main menu ")
+        else:
+            uname = input("Enter the your Email/user-name hare -> ")
+            pwd = input("Enter  your password hare -> ")
+            # This allready Account
+
+            if self.user_name == uname and self.password == pwd:
+                print("You Have Sinned in Welcome your Account ")
+
+                self.loggin = True
+            else:
+                print("Please Input correct Credentials.... ")
+        print("\n")
+        self.menu()
 
 
 obj = chartbook()
