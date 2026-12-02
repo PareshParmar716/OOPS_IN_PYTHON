@@ -22,15 +22,24 @@ b = "z"
 
 from oops_project import chartbook
 
-# user1 = chartbook()
 
-
-str_ = "paresh"
-
-a1 = len(str_)  # this called functions hare used
-print(a1)
-
-
-# methods
 user1 = chartbook()
-user1.send_messges()  # this called methods like user1.send_messges (commig hare )
+print(user1.id)
+
+user2 = chartbook()
+print(user2.id)
+
+user3 = chartbook()
+print(user3.id)
+
+
+# str_ = "paresh"
+
+# a1 = len(str_)  # this called functions hare used
+# print(a1)
+
+
+# #getter and steer
+# print(user1.get_name())
+# print(user1.set_name("PARESH PARMAR"))
+# print(user1.get_name())

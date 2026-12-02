@@ -1,9 +1,22 @@
 class chartbook:
+    __user_id = 0
+
     def __init__(self):
+        self.id = chartbook.__user_id
+        chartbook.__user_id += 1
+        self.__name = "Default User"
+
         self.user_name = ""
         self.password = ""
         self.loggin = False
+
         # self.menu() this direct call main menu this rough.py
+
+    def get_name(self):
+        return self.__name
+
+    def set_name(self, values):
+        self.__name = values
 
     def menu(self):
         user_input = input("""
